@@ -66,8 +66,7 @@ const RE_NUMBER =
 const RE_FUNCTION_NAME = /^(?:\$?[_a-z][A-Za-z0-9_$]*!?)(?=\s*(?:\(|=\s*\|))/
 const RE_TYPE_NAME = /^[A-Z][A-Za-z0-9_$]*/
 const RE_IDENTIFIER = /^\$?[_a-z][A-Za-z0-9_$]*!?/
-const RE_PUNCTUATION =
-  /^(?:\.\.<|\.\.=|->|=>|<-|!=|==|<=|>=|::|:=|\?\?|\.\.\.|\.\.|[()[\]{},.:+*=\-!&?\/\\%^<>|])+/u
+const RE_PUNCTUATION = /^(?:\.\.<|\.\.=|->|=>|<-|!=|==|<=|>=|::|:=|\?\?|\.\.\.|\.\.|[()[\]{},.:+*=\-!&?\/\\%^<>|])+/u
 const RE_ANY_CHARACTER = /^./u
 
 export const initialLineState = {
